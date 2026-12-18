@@ -1,6 +1,3 @@
-| Tarih | Konu | Not dosyası |
-|---|---|---|
-|17.12.2026|Github|İlk Not|
 # C++'ta dizilerin boyutunu ayarlama
 ## Nerede karşılaştım?
 Bu konuyla Programlamaya Giriş Dersinin github sayfasında ders çalışırken karşılaştım.
