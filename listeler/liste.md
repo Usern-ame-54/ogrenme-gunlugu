@@ -10,7 +10,7 @@ C++'ta dizilerin boyutunu atarken CONST tipli değerlerin kullanılması gerekti
 	int size = 10;
 	int arrayOfInt[size] = { 0 }; //Hata verir
 
-  const int size = 10;
+  	const int size = 10;
 	int arrayOfInt[size] = { 0 }; // Hata vermez
 
 ## Kaynak
