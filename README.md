@@ -1,5 +1,5 @@
 # Öğrenme Günlüğüm
-Ödev günlüğü. Şuanlık fazla bir amacı yok.
+Ödev günlüğü. Şuanlık github'u öğrenmek için kullanılıyor.
 ## Notlar
 | Tarih | Konu | Not dosyası |
 |---|---|---|
